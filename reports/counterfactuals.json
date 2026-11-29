@@ -1,5 +1,5 @@
 {
-  "n_alerts": 1293,
+  "n_alerts": 1294,
   "analyses": [
     {
       "alert_id": "fsis::092-2019",
@@ -144813,6 +144813,118 @@
           "original_score": 1.89982,
           "perturbed_score": 1.34232,
           "delta": -0.5575,
+          "direction": "↓"
+        }
+      ]
+    },
+    {
+      "alert_id": "rasff::2026.10610",
+      "title": "Listeria monocytogenes in Greek shepherd's cheese",
+      "source_id": "rasff",
+      "hazard_specific": "listeria monocytogenes",
+      "severity_raw": "information notification for follow-up/potential risk",
+      "original_score": 4.07797,
+      "original_percentile": null,
+      "top_driver": "hazard→mineral_oil",
+      "perturbations": [
+        {
+          "perturbation": "hazard→Listeria",
+          "perturbation_he": "סיכון→ליסטריה",
+          "field": "hazard_specific",
+          "new_value": "Listeria monocytogenes",
+          "original_score": 4.07797,
+          "perturbed_score": 4.04051,
+          "delta": -0.03746,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "hazard→mineral_oil",
+          "perturbation_he": "סיכון→שמן מינרלי",
+          "field": "hazard_specific",
+          "new_value": "mineral oil MOSH/MOAH (chronic chemical)",
+          "original_score": 4.07797,
+          "perturbed_score": 1.28455,
+          "delta": -2.79342,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "hazard→allergen",
+          "perturbation_he": "סיכון→אלרגן",
+          "field": "hazard_specific",
+          "new_value": "undeclared allergen: peanuts, sesame",
+          "original_score": 4.07797,
+          "perturbed_score": 1.33751,
+          "delta": -2.74046,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "severity→ClassI",
+          "perturbation_he": "חומרה→Class I",
+          "field": "severity_raw",
+          "new_value": "Class I",
+          "original_score": 4.07797,
+          "perturbed_score": 3.92577,
+          "delta": -0.1522,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "severity→ClassIII",
+          "perturbation_he": "חומרה→Class III",
+          "field": "severity_raw",
+          "new_value": "Class III",
+          "original_score": 4.07797,
+          "perturbed_score": 3.24827,
+          "delta": -0.8297,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "dist→nationwide",
+          "perturbation_he": "הפצה→ארצית",
+          "field": "distribution_countries",
+          "new_value": "[\"United States\"]",
+          "original_score": 4.07797,
+          "perturbed_score": 4.63366,
+          "delta": 0.55569,
+          "direction": "↑"
+        },
+        {
+          "perturbation": "dist→local_only",
+          "perturbation_he": "הפצה→מקומית",
+          "field": "distribution_countries",
+          "new_value": "[\"limited local area, single county\"]",
+          "original_score": 4.07797,
+          "perturbed_score": 4.43794,
+          "delta": 0.35997,
+          "direction": "↑"
+        },
+        {
+          "perturbation": "dist→+Israel",
+          "perturbation_he": "הפצה→+ישראל",
+          "field": "_append_israel",
+          "new_value": null,
+          "original_score": 4.07797,
+          "perturbed_score": 3.86681,
+          "delta": -0.21116,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "rte→add_RTE",
+          "perturbation_he": "מוצר→RTE",
+          "field": "_prepend_desc",
+          "new_value": "Ready-to-eat product. ",
+          "original_score": 4.07797,
+          "perturbed_score": 2.02861,
+          "delta": -2.04936,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "rte→cooked",
+          "perturbation_he": "מוצר→בישול נדרש",
+          "field": "_prepend_desc",
+          "new_value": "Requires thorough cooking before consumption. ",
+          "original_score": 4.07797,
+          "perturbed_score": 3.03696,
+          "delta": -1.04101,
           "direction": "↓"
         }
       ]

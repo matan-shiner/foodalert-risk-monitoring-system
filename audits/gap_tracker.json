@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-09-09",
+  "last_run": "2026-12-17",
   "pending_gaps": [
     {
       "company": "Marché d'ici et d'ailleurs inc. (via MAPAQ public health alert)",
@@ -8,24 +8,51 @@
       "hazard": "Clostridium botulinum (may support growth of)",
       "source_post_url": "https://efoodalert.com/2026/09/05/recalls-and-alerts-september-4-5-2026/",
       "first_flagged": "2026-09-09",
+      "checks_missing": 2
+    },
+    {
+      "company": "Charcuterie Charlevoisienne (Saint-Urbain, QC)",
+      "product": "Various pâtés and terrines (125g)",
+      "country": "Canada (Quebec)",
+      "hazard": "Listeria monocytogenes (possible)",
+      "source_post_url": "https://efoodalert.com/2026/12/15/recalls-and-alerts-december-15-2026/",
+      "first_flagged": "2026-12-17",
       "checks_missing": 1
     },
     {
-      "company": "FreshPoint",
-      "product": "Created Fresh! brand Cranberry Chicken Salad Wedge sandwiches (4.5oz)",
+      "company": "Pacific Coast Producers",
+      "product": "Great Value brand and Food Lion brand Sliced Yellow Cling Peaches in Water (14.5 oz cans)",
       "country": "United States",
-      "hazard": "undeclared egg",
-      "source_post_url": "https://efoodalert.com/2026/09/08/recalls-and-alerts-september-8-2026/",
-      "first_flagged": "2026-09-09",
+      "hazard": "heavy metal contamination (lead)",
+      "source_post_url": "https://efoodalert.com/2026/12/15/recalls-and-alerts-december-15-2026/",
+      "first_flagged": "2026-12-17",
       "checks_missing": 1
     },
     {
-      "company": "Lemond Food Corp. / Seoul Trading Corp.",
-      "product": "Ofood brand Mild Ssamjang Original Seasoned Soybean Paste (170g, 500g, 1kg)",
+      "company": "FreshPoint Central Florida, Inc.",
+      "product": "Four varieties of breakfast sandwich",
       "country": "United States",
-      "hazard": "undeclared peanut",
-      "source_post_url": "https://efoodalert.com/2026/09/08/recalls-and-alerts-september-8-2026/",
-      "first_flagged": "2026-09-09",
+      "hazard": "Listeria monocytogenes (possible)",
+      "source_post_url": "https://efoodalert.com/2026/12/10/recalls-and-alerts-december-10-2026/",
+      "first_flagged": "2026-12-17",
+      "checks_missing": 1
+    },
+    {
+      "company": "Iyasa Holistics LLC",
+      "product": "Organic Neem Leaf Powder (8 oz)",
+      "country": "United States",
+      "hazard": "Salmonella",
+      "source_post_url": "https://efoodalert.com/2026/12/10/recalls-and-alerts-december-10-2026/",
+      "first_flagged": "2026-12-17",
+      "checks_missing": 1
+    },
+    {
+      "company": "Tasti Products Limited",
+      "product": "Various Tasti brand products",
+      "country": "New Zealand",
+      "hazard": "foreign matter contamination (metal wire)",
+      "source_post_url": "https://efoodalert.com/2026/12/15/recalls-and-alerts-december-15-2026/",
+      "first_flagged": "2026-12-17",
       "checks_missing": 1
     }
   ]

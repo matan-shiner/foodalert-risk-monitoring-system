@@ -1,0 +1,64 @@
+name: Toggle sources (disable / enable)
+
+# Manual button: Actions -> "Toggle sources" -> Run workflow.
+# Edits config/source_switches.json, then triggers the daily pipeline, which
+# parks (disable) or restores (enable) the source's stored rows and rebuilds
+# the dashboard. Nothing is ever deleted.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'disable = switch off, enable = switch back on'
+        required: true
+        type: choice
+        options: [enable, disable]
+        default: enable
+      source:
+        description: 'Source to change'
+        required: true
+        type: choice
+        options: [caa_japan, samr_china, fda_thailand, all_three]
+        default: all_three
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  toggle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Edit config/source_switches.json
+        run: |
+          python3 - <<'PY'
+          import json, datetime
+          p = "config/source_switches.json"
+          cfg = json.load(open(p, encoding="utf-8"))
+          src = "${{ github.event.inputs.source }}"
+          targets = ["caa_japan", "samr_china", "fda_thailand"] if src == "all_three" else [src]
+          off = set(cfg.get("disabled_sources", []))
+          if "${{ github.event.inputs.action }}" == "disable":
+              off |= set(targets)
+              cfg["disabled_since"] = datetime.date.today().isoformat()
+          else:
+              off -= set(targets)
+          cfg["disabled_sources"] = sorted(off)
+          json.dump(cfg, open(p, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+          print("disabled now:", cfg["disabled_sources"])
+          PY
+
+      - name: Commit config
+        run: |
+          git config user.name  "FoodSafe Bot"
+          git config user.email "foodsafe-bot@users.noreply.github.com"
+          git add config/source_switches.json
+          git diff --cached --quiet && echo "No change" || (git commit -m "Toggle sources: ${{ github.event.inputs.action }} ${{ github.event.inputs.source }}" && git push)
+
+      - name: Run the daily pipeline now to apply the change
+        run: gh workflow run daily.yml
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

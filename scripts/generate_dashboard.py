@@ -23,6 +23,9 @@ import re
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src import db
 from src.gsfa_taxonomy import top_level_category
+from src.source_switches import disabled_sources
+
+_OFF_SOURCES = set(disabled_sources())  # temporarily disabled sources (config/source_switches.json)
 
 # ── thresholds (mirror rank_daily.py) ────────────────────────────────────────
 CRITICAL_THRESHOLD = 0.95
@@ -621,15 +624,15 @@ def main() -> None:
         "product_category": _breakdown("top_level_cat(product_category)", 10),
         "origin_country":   _breakdown("origin_country",   10),
         "source": {
-            "labels": list(SOURCE_LABELS.values()),
+            "labels": [SOURCE_LABELS[k] for k in SOURCE_LABELS if k not in _OFF_SOURCES],
             "data": [
                 conn.execute(
                     "SELECT COUNT(*) FROM alerts WHERE source_id=? AND source_published_date BETWEEN ? AND ?",
                     (sid, window_start.isoformat(), ref_date.isoformat())
                 ).fetchone()[0]
-                for sid in SOURCE_LABELS
+                for sid in SOURCE_LABELS if sid not in _OFF_SOURCES
             ],
-            "colors": list(SOURCE_COLORS.values()),
+            "colors": [SOURCE_COLORS[k] for k in SOURCE_COLORS if k not in _OFF_SOURCES],
         },
     }
 

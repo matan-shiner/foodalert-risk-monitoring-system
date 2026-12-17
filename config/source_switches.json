@@ -1,0 +1,6 @@
+{
+  "_comment": "Temporarily disabled sources. Disabled sources are skipped by ingestion and their rows are moved out of the live tables (alerts, alert_scores) into alerts_archive / alert_scores_archive. Nothing is deleted. To restore: remove the source id from the list (or run the 'Toggle sources' workflow with action=enable); the next pipeline run moves the rows back.",
+  "disabled_sources": ["caa_japan", "samr_china", "fda_thailand"],
+  "disabled_since": "2026-12-18",
+  "reason": "Output quality not good enough yet (Japan: dates/ingestion issues; China and Thailand: translation dependency failing since 2026-09-04)."
+}

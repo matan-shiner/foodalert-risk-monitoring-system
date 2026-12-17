@@ -58,6 +58,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # ── Daily pipeline ──────────────────────────────────────────────────────
+      # Park/restore sources according to config/source_switches.json (non-destructive)
+      - name: Apply source on/off switches
+        run: python3 scripts/apply_source_switches.py
+
       - name: Ingest new alerts (smart per-source window)
         run: python3 scripts/ingest.py --smart
 

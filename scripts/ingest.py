@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.pipeline import run_all
 from src.collectors import COLLECTORS
+from src.source_switches import disabled_sources, enabled_sources
 
 # Safety buffer: even in smart mode, never look back less than this many days.
 # Guards against a source that was silent yesterday publishing 3 weeks late.
@@ -38,8 +39,8 @@ def _last_seen_per_source(sources: list[str]) -> dict[str, datetime]:
 
 def main():
     parser = argparse.ArgumentParser(description="Ingest food safety alerts")
-    parser.add_argument("--sources", nargs="+", default=list(COLLECTORS.keys()),
-                        help=f"Sources to run (default: all). Available: {', '.join(COLLECTORS.keys())}")
+    parser.add_argument("--sources", nargs="+", default=enabled_sources(COLLECTORS.keys()),
+                        help=f"Sources to run (default: all except those disabled in config/source_switches.json). Available: {', '.join(COLLECTORS.keys())}")
     parser.add_argument("--days", type=int, default=730,
                         help="Look-back window in days (default: 730 = 2 years)")
     parser.add_argument("--limit", type=int, default=None,
@@ -49,6 +50,8 @@ def main():
                              f"with a minimum of {SMART_MIN_DAYS} days back. "
                              "Prevents gaps when a source goes silent for weeks.")
     args = parser.parse_args()
+    if disabled_sources():
+        print(f"Disabled sources (config/source_switches.json): {', '.join(disabled_sources())}")
 
     if args.smart:
         last_seen = _last_seen_per_source(args.sources)

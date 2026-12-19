@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-19",
   "pending_gaps": [
     {
       "company": "Marché d'ici et d'ailleurs inc. (via MAPAQ public health alert)",
@@ -8,7 +8,7 @@
       "hazard": "Clostridium botulinum (may support growth of)",
       "source_post_url": "https://efoodalert.com/2026/09/05/recalls-and-alerts-september-4-5-2026/",
       "first_flagged": "2026-09-09",
-      "checks_missing": 2
+      "checks_missing": 3
     },
     {
       "company": "Charcuterie Charlevoisienne (Saint-Urbain, QC)",
@@ -17,7 +17,7 @@
       "hazard": "Listeria monocytogenes (possible)",
       "source_post_url": "https://efoodalert.com/2026/12/15/recalls-and-alerts-december-15-2026/",
       "first_flagged": "2026-12-17",
-      "checks_missing": 1
+      "checks_missing": 2
     },
     {
       "company": "Pacific Coast Producers",
@@ -26,7 +26,7 @@
       "hazard": "heavy metal contamination (lead)",
       "source_post_url": "https://efoodalert.com/2026/12/15/recalls-and-alerts-december-15-2026/",
       "first_flagged": "2026-12-17",
-      "checks_missing": 1
+      "checks_missing": 2
     },
     {
       "company": "FreshPoint Central Florida, Inc.",
@@ -35,7 +35,7 @@
       "hazard": "Listeria monocytogenes (possible)",
       "source_post_url": "https://efoodalert.com/2026/12/10/recalls-and-alerts-december-10-2026/",
       "first_flagged": "2026-12-17",
-      "checks_missing": 1
+      "checks_missing": 2
     },
     {
       "company": "Iyasa Holistics LLC",
@@ -44,7 +44,7 @@
       "hazard": "Salmonella",
       "source_post_url": "https://efoodalert.com/2026/12/10/recalls-and-alerts-december-10-2026/",
       "first_flagged": "2026-12-17",
-      "checks_missing": 1
+      "checks_missing": 2
     },
     {
       "company": "Tasti Products Limited",
@@ -53,6 +53,96 @@
       "hazard": "foreign matter contamination (metal wire)",
       "source_post_url": "https://efoodalert.com/2026/12/15/recalls-and-alerts-december-15-2026/",
       "first_flagged": "2026-12-17",
+      "checks_missing": 2
+    },
+    {
+      "company": "Delicious Food Distribution Inc. (Brooklyn, NY)",
+      "product": "Ayyub Natural Organic Apricot with pits (1 lb bags)",
+      "country": "United States",
+      "hazard": "undeclared sulfites",
+      "source_post_url": "https://efoodalert.com/2026/12/17/recalls-and-alerts-december-16-17-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "Greener Harvest Seed Company LLC",
+      "product": "Greener Harvest Seed Co., Broccoli, Waltham 29 (1 lb bags)",
+      "country": "United States",
+      "hazard": "Salmonella (possible)",
+      "source_post_url": "https://efoodalert.com/2026/12/17/recalls-and-alerts-december-16-17-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "Arbonne International",
+      "product": "BEWELL Superfood Greens; Dietary Supplement (7.8 oz)",
+      "country": "United States",
+      "hazard": "excess levels of filth",
+      "source_post_url": "https://efoodalert.com/2026/12/17/recalls-and-alerts-december-16-17-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "GoMacro",
+      "product": "Cherries + Berries MacroBars",
+      "country": "United States",
+      "hazard": "choking hazard (cherry pits or pit fragments)",
+      "source_post_url": "https://efoodalert.com/2026/12/17/recalls-and-alerts-december-16-17-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "Produit Pita Achtaroute (Montréal, QC)",
+      "product": "Multiple bread varieties (400g)",
+      "country": "Canada (Quebec)",
+      "hazard": "undeclared soy",
+      "source_post_url": "https://efoodalert.com/2026/12/17/recalls-and-alerts-december-16-17-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "RFAUproduction (Gatineau, QC)",
+      "product": "Chiquetaille (chiktay) de hareng fumé / Smoked herring chiktay",
+      "country": "Canada (Quebec)",
+      "hazard": "unsafe processing (not food-safety assured)",
+      "source_post_url": "https://efoodalert.com/2026/12/17/recalls-and-alerts-december-16-17-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "San Joaquin Figs, Inc.",
+      "product": "NUTRA-FIG Golden California Figs (9 oz)",
+      "country": "United States",
+      "hazard": "aflatoxin contamination (possible)",
+      "source_post_url": "https://efoodalert.com/2026/12/18/recalls-and-alerts-december-18-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "Legendary Trading Corp.",
+      "product": "XQ brand Spicy Chili Sauce (450g)",
+      "country": "Canada",
+      "hazard": "undeclared sesame",
+      "source_post_url": "https://efoodalert.com/2026/12/18/recalls-and-alerts-december-18-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "Bento inc. (Walmart, Saint-Jérôme, QC)",
+      "product": "Ready-to-eat products (unspecified)",
+      "country": "Canada (Quebec)",
+      "hazard": "unsafe preparation/packaging",
+      "source_post_url": "https://efoodalert.com/2026/12/18/recalls-and-alerts-december-18-2026/",
+      "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "Dépanneur Léon (Montréal, QC)",
+      "product": "Chicktay Morue / Cod chicktay; Chicktay Arranso (30 oz)",
+      "country": "Canada (Quebec)",
+      "hazard": "unsafe preparation/packaging",
+      "source_post_url": "https://efoodalert.com/2026/12/18/recalls-and-alerts-december-18-2026/",
+      "first_flagged": "2026-12-19",
       "checks_missing": 1
     }
   ]

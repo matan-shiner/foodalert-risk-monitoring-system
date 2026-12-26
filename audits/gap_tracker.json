@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-19",
+  "last_run": "2026-12-26",
   "pending_gaps": [
     {
       "company": "Marché d'ici et d'ailleurs inc. (via MAPAQ public health alert)",
@@ -9,15 +9,6 @@
       "source_post_url": "https://efoodalert.com/2026/09/05/recalls-and-alerts-september-4-5-2026/",
       "first_flagged": "2026-09-09",
       "checks_missing": 3
-    },
-    {
-      "company": "Charcuterie Charlevoisienne (Saint-Urbain, QC)",
-      "product": "Various pâtés and terrines (125g)",
-      "country": "Canada (Quebec)",
-      "hazard": "Listeria monocytogenes (possible)",
-      "source_post_url": "https://efoodalert.com/2026/12/15/recalls-and-alerts-december-15-2026/",
-      "first_flagged": "2026-12-17",
-      "checks_missing": 2
     },
     {
       "company": "Pacific Coast Producers",
@@ -143,6 +134,42 @@
       "hazard": "unsafe preparation/packaging",
       "source_post_url": "https://efoodalert.com/2026/12/18/recalls-and-alerts-december-18-2026/",
       "first_flagged": "2026-12-19",
+      "checks_missing": 1
+    },
+    {
+      "company": "Z2K Inc. (Saint Albans, NY)",
+      "product": "Fresh Dry Fish Calbasu-Calbasu / Fish Dry Ghoinnya (11 lb boxes)",
+      "country": "United States",
+      "hazard": "Clostridium botulinum risk (improper evisceration)",
+      "source_post_url": "https://efoodalert.com/2026/12/24/recalls-and-alerts-december-24-2026/",
+      "first_flagged": "2026-12-26",
+      "checks_missing": 1
+    },
+    {
+      "company": "David Jones (NZ) Pty Limited",
+      "product": "Amaretti brand Virginia Assorted Biscuit Barrel (260g)",
+      "country": "New Zealand",
+      "hazard": "undeclared hazelnut",
+      "source_post_url": "https://efoodalert.com/2026/12/24/recalls-and-alerts-december-24-2026/",
+      "first_flagged": "2026-12-26",
+      "checks_missing": 1
+    },
+    {
+      "company": "True North Creamery LLC (Northport, WA)",
+      "product": "Raw whole milk (half-gallon and quart containers)",
+      "country": "United States",
+      "hazard": "Shiga toxin-producing E. coli",
+      "source_post_url": "https://www.foodsafetynews.com/2026/12/two-dairies-recall-raw-milk/",
+      "first_flagged": "2026-12-26",
+      "checks_missing": 1
+    },
+    {
+      "company": "Cowlitz Hill Guernseys LLC (Salkum, WA)",
+      "product": "Cowlitz Hill Registered Guernsey's Grade A Raw Milk / Golden Guernsey Milk (1 gal containers)",
+      "country": "United States",
+      "hazard": "unspecified possible health risk (no pathogen named)",
+      "source_post_url": "https://www.foodsafetynews.com/2026/12/two-dairies-recall-raw-milk/",
+      "first_flagged": "2026-12-26",
       "checks_missing": 1
     }
   ]

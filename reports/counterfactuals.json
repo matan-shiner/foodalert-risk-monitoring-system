@@ -1,5 +1,5 @@
 {
-  "n_alerts": 1453,
+  "n_alerts": 1454,
   "analyses": [
     {
       "alert_id": "fsis::092-2019",
@@ -162733,6 +162733,118 @@
           "original_score": 1.973,
           "perturbed_score": 1.34608,
           "delta": -0.62692,
+          "direction": "↓"
+        }
+      ]
+    },
+    {
+      "alert_id": "rasff::2026.11622",
+      "title": "Foreign bodies (stones) in kidney beans from Türkiye",
+      "source_id": "rasff",
+      "hazard_specific": "",
+      "severity_raw": "information notification for attention/serious",
+      "original_score": 1.7076,
+      "original_percentile": null,
+      "top_driver": "rte→add_RTE",
+      "perturbations": [
+        {
+          "perturbation": "hazard→Listeria",
+          "perturbation_he": "סיכון→ליסטריה",
+          "field": "hazard_specific",
+          "new_value": "Listeria monocytogenes",
+          "original_score": 1.7076,
+          "perturbed_score": 3.27188,
+          "delta": 1.56428,
+          "direction": "↑"
+        },
+        {
+          "perturbation": "hazard→mineral_oil",
+          "perturbation_he": "סיכון→שמן מינרלי",
+          "field": "hazard_specific",
+          "new_value": "mineral oil MOSH/MOAH (chronic chemical)",
+          "original_score": 1.7076,
+          "perturbed_score": 0.91052,
+          "delta": -0.79708,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "hazard→allergen",
+          "perturbation_he": "סיכון→אלרגן",
+          "field": "hazard_specific",
+          "new_value": "undeclared allergen: peanuts, sesame",
+          "original_score": 1.7076,
+          "perturbed_score": 1.00132,
+          "delta": -0.70628,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "severity→ClassI",
+          "perturbation_he": "חומרה→Class I",
+          "field": "severity_raw",
+          "new_value": "Class I",
+          "original_score": 1.7076,
+          "perturbed_score": 2.53415,
+          "delta": 0.82655,
+          "direction": "↑"
+        },
+        {
+          "perturbation": "severity→ClassIII",
+          "perturbation_he": "חומרה→Class III",
+          "field": "severity_raw",
+          "new_value": "Class III",
+          "original_score": 1.7076,
+          "perturbed_score": 0.88037,
+          "delta": -0.82723,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "dist→nationwide",
+          "perturbation_he": "הפצה→ארצית",
+          "field": "distribution_countries",
+          "new_value": "[\"United States\"]",
+          "original_score": 1.7076,
+          "perturbed_score": 2.6497,
+          "delta": 0.9421,
+          "direction": "↑"
+        },
+        {
+          "perturbation": "dist→local_only",
+          "perturbation_he": "הפצה→מקומית",
+          "field": "distribution_countries",
+          "new_value": "[\"limited local area, single county\"]",
+          "original_score": 1.7076,
+          "perturbed_score": 2.45,
+          "delta": 0.7424,
+          "direction": "↑"
+        },
+        {
+          "perturbation": "dist→+Israel",
+          "perturbation_he": "הפצה→+ישראל",
+          "field": "_append_israel",
+          "new_value": null,
+          "original_score": 1.7076,
+          "perturbed_score": 1.42416,
+          "delta": -0.28344,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "rte→add_RTE",
+          "perturbation_he": "מוצר→RTE",
+          "field": "_prepend_desc",
+          "new_value": "Ready-to-eat product. ",
+          "original_score": 1.7076,
+          "perturbed_score": -0.02714,
+          "delta": -1.73474,
+          "direction": "↓"
+        },
+        {
+          "perturbation": "rte→cooked",
+          "perturbation_he": "מוצר→בישול נדרש",
+          "field": "_prepend_desc",
+          "new_value": "Requires thorough cooking before consumption. ",
+          "original_score": 1.7076,
+          "perturbed_score": 0.71452,
+          "delta": -0.99308,
           "direction": "↓"
         }
       ]
